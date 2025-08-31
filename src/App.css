@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; 
+  background-color: #F9F9F9; /* very light gray for clean premium feel */
+  color: #111111; /* near-black text */
+}
+
+.header {
+  width: 100%;
+  background: #000000; /* black header */
+  color: white;
+  padding: 10px 20px;
+  margin: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.header nav a {
+  margin: 0 1rem;
+  color: white;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.header nav a:hover {
+  color: #E5E5E5; /* subtle gray hover */
+}
+
+.footer {
+  width: 100%;
+  background: #000000; /* black footer */
+  color: white;
+  padding: 10px;
+  text-align: center; 
+  margin: 0;
+}
+
+.page {
+  padding: 1rem;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.product-card {
+  border: 1px solid #E0E0E0;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #FFFFFF; /* pure white card */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  background-color: #000000; /* black buttons */
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #333333; /* dark gray hover */
+}
+
+.main-content {
+  max-width: 1000px;
+  margin: 0 auto;   
+  padding: 20px;
+}
+
+form {
+  display: inline-block;
+  text-align: left;
+  margin-top: 20px;
+}
+
+form div {
+  margin-bottom: 10px;
+}
+
+img {
+  max-width: 200px;  
+  height: auto;      
+  display: block;    
+  margin: 0 auto;    
+}
+
+.order-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  text-align: left;
+  background: #FFFFFF;
+}
+
+.inputbox {
+  margin: 20px;
+}
+
+.product-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
