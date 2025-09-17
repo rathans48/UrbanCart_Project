@@ -1,6 +1,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  font-size: 24px; /* upscale text globally */
   overflow-x: hidden; 
   background-color: #F9F9F9; /* very light gray for clean premium feel */
   color: #111111; /* near-black text */
@@ -10,24 +11,26 @@ body {
   width: 100%;
   background: #000000; /* black header */
   color: white;
-  padding: 10px 20px;
+  padding: 12px 25px; /* bigger padding */
   margin: 0;
   box-sizing: border-box;
   display: flex;
   justify-content: space-between; 
   align-items: center;
+  font-size: 22px;
 }
 
 .header .logo {
-  font-size: 1.5rem;
+  font-size: 1.9rem; /* upscale logo font */
   font-weight: bold;
 }
 
 .header nav a {
-  margin: 0 1rem;
+  margin: 0 1.25rem; /* a little more spacing */
   color: white;
   text-decoration: none;
   transition: color 0.2s ease;
+  font-size: 1.1rem;
 }
 
 .header nav a:hover {
@@ -38,45 +41,49 @@ body {
   width: 100%;
   background: #000000; /* black footer */
   color: white;
-  padding: 10px;
+  padding: 12px;
   text-align: center; 
   margin: 0;
+  font-size: 1.05rem;
 }
 
 .page {
-  padding: 1rem;
+  padding: 1.25rem;
   text-align: center;
 }
 
 .grid {
   display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
 .product-card {
   border: 1px solid #E0E0E0;
-  padding: 1rem;
-  border-radius: 8px;
+  grid-template-columns: repeat(4, 1fr);
+  gap:20px;
+  padding: 1.25rem;
+  border-radius: 10px;
   background: #FFFFFF; /* pure white card */
-  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.05);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .product-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
 }
 
 button {
-  margin: 0.5rem;
-  padding: 0.5rem 1rem;
+  margin: 0.65rem;
+  padding: 0.65rem 1.25rem;
   cursor: pointer;
   background-color: #000000; /* black buttons */
   color: #FFFFFF;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   font-weight: 600;
+  font-size: 1.05rem;
   transition: background-color 0.2s ease;
 }
 
@@ -85,23 +92,25 @@ button:hover {
 }
 
 .main-content {
-  max-width: 1000px;
+  max-width: 1100px; /* slightly wider */
   margin: 0 auto;   
-  padding: 20px;
+  padding: 25px;
 }
 
 form {
   display: inline-block;
   text-align: left;
-  margin-top: 20px;
+  margin-top: 25px;
+  font-size: 1.05rem;
+  font-size: 24px;
 }
 
 form div {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 img {
-  max-width: 200px;  
+  max-width: 230px;  
   height: auto;      
   display: block;    
   margin: 0 auto;    
@@ -112,21 +121,23 @@ img {
   flex-direction: column;
   align-items: flex-start;
   border: 1px solid #E0E0E0;
-  border-radius: 8px;
-  padding: 1rem;
-  margin-bottom: 1rem;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
   text-align: left;
   background: #FFFFFF;
+  font-size: 1.05rem;
 }
 
 .inputbox {
-  margin: 20px;
+  margin: 25px;
 }
 
 .product-card img {
-  width: 200px;
-  height: 200px;
-  object-fit: contain;
+  width: 100%;
+  height: auto;       /* keeps aspect ratio */
+  max-height: 200px;  /* adjust based on your card height */
+  object-fit: contain; /* ensures image fits without stretching */
   display: block;
-  margin: 0 auto;
+  margin: 0 auto;     /* centers the image horizontally */
 }
