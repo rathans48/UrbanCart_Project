@@ -10,6 +10,7 @@ function Header({ cartCount }) {
         <Link to="/cart">Cart ({cartCount})</Link>
         <Link to="/signup">Sign Up</Link>
         <Link to="/profile">Profile</Link>
+        <Link to="/admin">Admin</Link>
       </nav>
     </header>
   );

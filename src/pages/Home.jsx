@@ -16,7 +16,7 @@ function Home() {
       <h2>Welcome to Urban Cart</h2>
         <h3>Your one stop destination for all kinds of products</h3>
         <h3>Join today and enjoy hassle free and quick shopping now!</h3>
-        <img className="img"src="cart.jpg"></img>
+        <img className="img"src="/images/cart.jpg"></img>
         <br></br>
         <button onClick={goToProducts}>Check our products!</button>
         <button onClick={goToSignup}>Sign Up Now!</button>
